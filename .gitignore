@@ -1,0 +1,8 @@
+.mypy_cache/
+.venv/
+vendas_engenharia.db
+vendas_tratadas_avancado.xlsx
+
+# Os scripts do projeto permanecem rastreáveis.
+!base_vendas_avancado.py
+!pipeline_vendas_avancado.py
